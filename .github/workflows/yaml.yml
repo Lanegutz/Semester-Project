@@ -1,0 +1,42 @@
+name: Update BLS data
+
+on:
+  schedule:
+    # 21 UTC (3pm CT) daily
+    # 
+    - cron: "0 21 * * *"
+  workflow_dispatch: # adds a "Run workflow" button on GitHub
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install packages
+        run: pip install pandas requests
+
+      - name: Collect data
+        env:
+          BLS_API_KEY: ${{ secrets.BLS_API_KEY }}
+        run: python collect_data.py
+
+      - name: Commit if the data changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/bls_data.csv
+          if git diff --cached --quiet; then
+            echo "No new data."
+          else
+            git commit -m "Update BLS data"
+            git push
+          fi
+
