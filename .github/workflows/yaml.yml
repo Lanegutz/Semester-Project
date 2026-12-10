@@ -2,9 +2,8 @@ name: Update BLS data
 
 on:
   schedule:
-    # 21 UTC (3pm CT) daily
-    # 
-    - cron: "0 21 * * *"
+    # Runs at 3:15 am CT monthly on the 20th
+    - cron: "15 9 20 * *"
   workflow_dispatch: # adds a "Run workflow" button on GitHub
 
 permissions:
