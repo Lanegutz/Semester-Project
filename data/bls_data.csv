@@ -497,8 +497,9 @@ EIUIQ,Export price index (all exports),2026-05-01,168.8
 EIUIQ,Export price index (all exports),2026-06-01,167.5
 EIUIQ,Export price index (all exports),2026-07-01,165.2
 EIUIQ,Export price index (all exports),2026-08-01,167.0
-EIUIQ,Export price index (all exports),2026-09-01,171.0
-EIUIQ,Export price index (all exports),2026-10-01,172.9
+EIUIQ,Export price index (all exports),2026-09-01,170.9
+EIUIQ,Export price index (all exports),2026-10-01,173.2
+EIUIQ,Export price index (all exports),2026-11-01,172.0
 EIUIR,Import price index (all imports),2006-01-01,113.7
 EIUIR,Import price index (all imports),2006-02-01,112.8
 EIUIR,Import price index (all imports),2006-03-01,112.7
@@ -746,8 +747,9 @@ EIUIR,Import price index (all imports),2026-05-01,150.7
 EIUIR,Import price index (all imports),2026-06-01,150.3
 EIUIR,Import price index (all imports),2026-07-01,149.8
 EIUIR,Import price index (all imports),2026-08-01,150.6
-EIUIR,Import price index (all imports),2026-09-01,152.2
-EIUIR,Import price index (all imports),2026-10-01,153.8
+EIUIR,Import price index (all imports),2026-09-01,152.1
+EIUIR,Import price index (all imports),2026-10-01,153.7
+EIUIR,Import price index (all imports),2026-11-01,154.9
 LNS11300000,Labor force participation rate,2006-01-01,66.0
 LNS11300000,Labor force participation rate,2006-02-01,66.1
 LNS11300000,Labor force participation rate,2006-03-01,66.2
